@@ -62,7 +62,7 @@ subprojects {
                 // CVE database only tracks the 4.1.x fix (4.1.132.Final); the 4.2.x
                 // clean version is 4.2.12.Final (validated CVE-free). Fix: ≥ 4.2.12.Final.
                 force("io.netty:netty-codec-http:4.2.12.Final")
-                force("io.netty:netty-codec-http2:4.2.12.Final")
+                force("io.netty:netty-codec-http2:4.2.21.Final")
                 force("io.netty:netty-codec:4.2.12.Final")
                 force("io.netty:netty-handler:4.2.12.Final")
                 force("io.netty:netty-transport:4.2.12.Final")

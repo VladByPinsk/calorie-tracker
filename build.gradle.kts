@@ -66,7 +66,7 @@ subprojects {
                 force("io.netty:netty-codec:4.2.12.Final")
                 force("io.netty:netty-handler:4.2.12.Final")
                 force("io.netty:netty-transport:4.2.12.Final")
-                force("io.netty:netty-common:4.2.12.Final")
+                force("io.netty:netty-common:4.2.21.Final")
                 force("io.netty:netty-buffer:4.2.12.Final")
 
                 // CVE-2025-48734 / GHSA-wxr5-93ph-8wr9 — commons-beanutils improper access
